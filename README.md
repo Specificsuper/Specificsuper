@@ -23,14 +23,9 @@
 ## 技术与工具
 
 **测试**：功能测试 · 接口测试 · UI 自动化 · 性能测试 · 流量回放  
-**开发**：Python · Java · SpringBoot · MyBatis · Vue.js · FastAPI · Celery  
+**开发**：SpringBoot · Vue.js · React · FastAPI · Celery  
 **数据与工程**：MySQL · Redis · MongoDB · PostgreSQL · RabbitMQ · Linux · Docker · CI/CD  
-**AI 与自动化**：Dify · MCP · LLM · Selenium · JMeter · Postman · Wireshark · Fiddler
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,spring,vue,fastapi,mysql,redis,mongodb,postgres,rabbitmq,linux,docker,githubactions" alt="技术栈图标">
-</p>
-
+**AI 与自动化**：Dify · MCP · LLM · Whistle
 ## 论文
 
 - Research on Change Information Retrieval Method for Energy Infrastructure Based on Optical Remote Sensing Images — *IEEE Access*, 2025
