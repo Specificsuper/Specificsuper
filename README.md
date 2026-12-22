@@ -6,7 +6,7 @@ Background in test development and engineering. I enjoy turning repetitive work 
   <img src="https://img.shields.io/badge/Software%20Engineer-0F172A?style=flat-square" alt="Software Engineer">
   <img src="https://img.shields.io/badge/AI%20Agent-4338CA?style=flat-square" alt="AI Agent">
   <img src="https://img.shields.io/badge/LLM%20Applications-0F766E?style=flat-square" alt="LLM Applications">
-  <img src="https://img.shields.io/badge/MCP-7C3AED?style=flat-square" alt="Harness">
+  <img src="https://img.shields.io/badge/Harness-7C3AED?style=flat-square" alt="Harness">
 </p>
 
 ## Focus
