@@ -1,6 +1,6 @@
-软件工程师，关注 AI Agent、LLM 应用与工程落地。
+Software engineer focused on AI agents, LLM applications, and applied engineering.
 
-有测试开发与工程背景，喜欢把重复工作做成工具。
+Background in test development and engineering. I enjoy turning repetitive work into practical tools.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Software%20Engineer-0F172A?style=flat-square" alt="Software Engineer">
@@ -9,24 +9,29 @@
   <img src="https://img.shields.io/badge/MCP-7C3AED?style=flat-square" alt="MCP">
 </p>
 
-## 关注方向
+## Focus
 
-- AI Agent 与应用工程
-- LLM 应用与工具链（MCP · Dify）
-- 工程效率与自动化
+- AI agents and application engineering
+- LLM applications and tooling
+- Engineering efficiency and automation
 
-## 经历概览
+## Experience
 
-- **转转 · 测试工程师**：电商业务测试
-- **海康威视 · 测试开发实习生**：测试平台与自动化
+- **Zhuanzhuan · Test Development Engineer**: testing tools and platform development
+- **Hikvision · Test Development Intern**: test platform and automation
 
-## 技术与工具
+## Tech & Tools
 
-**测试**：功能测试 · 接口测试 · UI 自动化 · 性能测试 · 流量回放  
-**开发**：SpringBoot · Vue.js · React · FastAPI · Celery  
-**数据与工程**：MySQL · Redis · MongoDB · PostgreSQL · RabbitMQ · Linux · Docker · CI/CD  
-**AI 与自动化**：Dify · MCP · LLM · Whistle
-## 论文
+**Testing**: Functional testing · API testing · UI automation · Performance testing · Traffic replay  
+**Development**: Python · Java · SpringBoot · MyBatis · Vue.js · FastAPI · Celery  
+**Data & Infrastructure**: MySQL · Redis · MongoDB · PostgreSQL · RabbitMQ · Linux · Docker · CI/CD  
+**AI & Automation**: Dify · MCP · LLM · Selenium · JMeter · Postman · Wireshark · Fiddler
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,spring,vue,fastapi,mysql,redis,mongodb,postgres,rabbitmq,linux,docker,githubactions" alt="Tech stack icons">
+</p>
+
+## Publications
 
 - Research on Change Information Retrieval Method for Energy Infrastructure Based on Optical Remote Sensing Images — *IEEE Access*, 2025
 - Extraction of Aquaculture Cages from High-Resolution Remote Sensing Images Based on Deep Learning — *IGARSS 2024*
